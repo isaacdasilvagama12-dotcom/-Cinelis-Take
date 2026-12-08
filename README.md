@@ -23,15 +23,7 @@ As três telas (home, catálogo e detalhes) ficam no mesmo `index.html` e o `scr
 - Catálogo: `index.html#catalogo`
 - Detalhes: `index.html#dark` (o `id` do título no fim)
 
-## Como rodar no VS Code
 
-1. Deixe `index.html`, `style.css` e `script.js` na mesma pasta, com a pasta `imagens` ao lado.
-2. Abra a pasta no VS Code (**File > Open Folder**).
-3. Clique com o botão direito em `index.html` e escolha **Open with Live Server** (extensão "Live Server"). Também dá para abrir o arquivo no navegador, mas o trailer pode não carregar sem o Live Server.
-
-## Imagens dos pôsteres
-
-Coloque os pôsteres em `imagens/`, em `.jpg`, com o mesmo nome do `id` do título (por exemplo `imagens/dark.jpg`). A lista completa está em `lista-de-imagens.txt`. Sem imagem, o card mostra um bloco azul com o nome do título.
 
 ## Como adicionar um título
 
@@ -51,14 +43,5 @@ No começo do `script.js`, copie um bloco da lista `T` e mude os dados:
 
 No bloco `DESTAQUE` do `script.js`, troque o valor de `youtube` pelo código que vem depois de `v=` no endereço do vídeo no YouTube. Confira se o trailer certo abre antes de apresentar.
 
-## Como publicar (GitHub Pages)
-
-1. Crie um repositório no GitHub e envie `index.html`, `style.css`, `script.js`, `README.md` e a pasta `imagens`.
-2. Em **Settings > Pages**, escolha a branch `main` e a pasta `/ (root)`.
-3. Em um ou dois minutos o link aparece: `https://seu-usuario.github.io/nome-do-repositorio/`.
-
-Depois de publicado, os nomes das imagens precisam estar em minúsculas e iguais aos da lista.
-
- Autor
 
 isaac luka gama — info 4º semestre
