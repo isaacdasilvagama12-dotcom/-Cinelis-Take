@@ -59,6 +59,6 @@ No bloco `DESTAQUE` do `script.js`, troque o valor de `youtube` pelo código que
 
 Depois de publicado, os nomes das imagens precisam estar em minúsculas e iguais aos da lista.
 
-## Autor
+ Autor
 
-[Seu nome] — [Turma e disciplina]
+isaac luka gama — info 4º semestre
